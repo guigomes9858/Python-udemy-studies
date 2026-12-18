@@ -27,7 +27,14 @@ Exercícios e anotações dos meus estudos de Python (cursos da Udemy), aula a a
 | `aula11.py` | Precedência de operadores |
 | `aula12.py` | Exercício: cálculo de IMC |
 | `aula13.py` | f-strings (IMC formatado) |
-| `aula14.py` | Em andamento |
+| `aula14.py` | Formatação de strings com `.format()` |
+| `aula15.py` | `input` e conversão para `int` (soma de dois números) |
+| `aula16.py` | `if` / `elif` / `else` com entrada do usuário (entrar/sair) |
+| `aula17.py` | `if` / `elif` / `else` com condições `True`/`False` |
+| `aula18.py` | `if` / `elif` / `else` com condições `True`/`False` |
+| `aula19.py` | Operadores de comparação (`>`, `>=`, `<`, `<=`, `==`, `!=`) |
+| `aula20.py` | Exercício: maior valor entre dois números com `if`/`elif`/`else` |
+| `aula21.py` | Operadores lógicos (`and`, `or`, `not`) e curto-circuito |
 | `variaveis_e_tipos.py` | Variáveis, tipos e entrada de dados |
 
 ## Como rodar
